@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flights - SkyTravel</title>
+<link rel="icon" type="image/-icon" href="logo.jpeg">
+<link rel="stylesheet" href="flight.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+.page-header{
+    height:50vh;
+    background:url("images/flights-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.page-header::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.page-header-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+    text-align:center;
+}
+
+.page-header-content h1{
+    font-size:60px;
+}
+
+.flight-search{
+    padding:80px 10%;
+}
+
+.search-form{
+    background:white;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    padding:30px;
+    border-radius:20px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.search-form input,
+.search-form select{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.search-form button{
+    border:none;
+    background:#0099ff;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.flight-results{
+    padding:20px 10% 80px;
+}
+
+.flight-card{
+    background:white;
+    margin-bottom:20px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.airline{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.airline i{
+    font-size:35px;
+    color:#0099ff;
+}
+
+.time{
+    text-align:center;
+}
+
+.price{
+    font-size:28px;
+    font-weight:bold;
+    color:#0099ff;
+}
+
+.book-btn{
+    padding:12px 25px;
+    border:none;
+    background:#0099ff;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.offers{
+    padding:80px 10%;
+}
+
+.offer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.offer{
+    border-radius:15px;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.offer img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.offer-content{
+    padding:20px;
+}
+
+.offer-content h3{
+    margin-bottom:10px;
+}
+
+.offer-content p{
+    color:#555;
+}
+
+.offer-content button{
+    margin-top:15px;
+    border:none;
+    background:#0099ff;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+.page-header-content h1{
+    font-size:40px;
+}
+
+.flight-card{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        SKYTRAVEL
+    </div>
+
+    <ul>
+        <li><a href="yaso.htm">Home</a></li>
+        <li><a href="flight.htm">Flights</a></li>
+        <li><a href="hotel.htm">Hotels</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="page-header">
+
+<div class="page-header-content">
+<h1>Find Your Flight</h1>
+<p>Search thousands of flights worldwide</p>
+</div>
+
+</section>
+
+<section class="flight-search">
+
+<div class="section-title">
+<h2>Search Flights</h2>
+</div>
+
+<form class="search-form">
+
+<input type="text" placeholder="From">
+
+<input type="text" placeholder="To">
+
+<input type="date">
+
+<input type="date">
+
+<select>
+<option>Economy</option>
+<option>Business</option>
+<option>First Class</option>
+</select>
+
+<button type="submit">
+Search Flights
+</button>
+
+</form>
+
+</section>
+
+<section class="flight-results">
+
+<div class="section-title">
+<h2>Popular Flights</h2>
+</div>
+
+<div class="flight-card">
+
+<div class="airline">
+<i class="fa-solid fa-plane"></i>
+<div>
+<h3>Emirates</h3>
+<p>Cairo → Dubai</p>
+</div>
+</div>
+
+<div class="time">
+<h3>08:00 AM</h3>
+<p>4h 20m</p>
+</div>
+
+<div class="price">
+$320
+</div>
+
+<button class="book-btn">
+Book Now
+</button>
+
+</div>
+
+<div class="flight-card">
+
+<div class="airline">
+<i class="fa-solid fa-plane"></i>
+<div>
+<h3>Qatar Airways</h3>
+<p>Cairo → Doha</p>
+</div>
+</div>
+
+<div class="time">
+<h3>01:15 PM</h3>
+<p>3h 10m</p>
+</div>
+
+<div class="price">
+$280
+</div>
+
+<button class="book-btn">
+Book Now
+</button>
+
+</div>
+
+<div class="flight-card">
+
+<div class="airline">
+<i class="fa-solid fa-plane"></i>
+<div>
+<h3>Turkish Airlines</h3>
+<p>Cairo → Istanbul</p>
+</div>
+</div>
+
+<div class="time">
+<h3>06:30 PM</h3>
+<p>2h 45m</p>
+</div>
+
+<div class="price">
+$350
+</div>
+
+<button class="book-btn">
+Book Now
+</button>
+
+</div>
+
+</section>
+
+<section class="offers">
+
+<div class="section-title">
+<h2>Special Offers</h2>
+</div>
+
+<div class="offer-grid">
+
+<div class="offer">
+<img src="login/dubai.jpeg" alt="">
+<div class="offer-content">
+<h3>Dubai Package</h3>
+<p>Flight + Hotel + Airport Transfer</p>
+<button>View Offer</button>
+</div>
+</div>
+
+<div class="offer">
+<img src="login/paris.jpeg" alt="">
+<div class="offer-content">
+<h3>Paris Escape</h3>
+<p>Special summer discount available.</p>
+<button>View Offer</button>
+</div>
+</div>
+
+<div class="offer">
+<img src="login/tokyo.jpeg" alt="">
+<div class="offer-content">
+<h3>Tokyo Adventure</h3>
+<p>Book now and save up to 25%.</p>
+<button>View Offer</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<div class="footer-content">
+
+<div>
+<h3>SkyTravel</h3>
+<p>Travel Beyond Limits.</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<a href="yaso.htm">Home</a><br>
+<a href="flight.htm">Flights</a><br>
+<a href="hotel.htm">Hotels</a>
+</div>
+
+<div>
+<h3>Follow Us</h3>
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-x-twitter"></i>
+</div>
+
+</div>
+</footer>
+
+</body>
+</html>

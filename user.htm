@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إدارة المستخدمين</title>
+<link rel="icon" type="image/-icon" href="logo.jpeg">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+.sidebar{
+    position:fixed;
+    right:0;
+    top:0;
+    width:260px;
+    height:100%;
+    background:#003566;
+    color:white;
+}
+
+.logo{
+    text-align:center;
+    padding:25px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.menu{
+    list-style:none;
+}
+
+.menu li{
+    padding:15px 25px;
+}
+
+.menu li:hover{
+    background:#001d3d;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+}
+
+.main{
+    margin-right:260px;
+    padding:30px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.add-btn{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.search{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.table-box{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#003566;
+    color:white;
+}
+
+th,td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+.btn{
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.edit{
+    background:#ffc107;
+}
+
+.delete{
+    background:#dc3545;
+    color:white;
+}
+
+.status{
+    color:green;
+    font-weight:bold;
+}
+
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        ✈ Sky Travel
+    </div>
+
+    <ul class="menu">
+        <li><a href="dash.htm">Dashboard</a></li>
+        <li><a href="users.htm">Users</a></li>
+        <li><a href="flight.htm">Flights</a></li>
+        <li><a href="hotel.htm">Hotels</a></li>
+        <li><a href="bokings.html">Bookings</a></li>
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <div class="header">
+        <h1>إدارة المستخدمين</h1>
+        <button class="add-btn">+ إضافة مستخدم</button>
+    </div>
+
+    <input
+    type="text"
+    id="search"
+    class="search"
+    placeholder="ابحث عن مستخدم...">
+
+    <div class="table-box">
+
+        <table id="userTable">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>الاسم</th>
+                    <th>البريد الإلكتروني</th>
+                    <th>الحالة</th>
+                    <th>الإجراءات</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>Ahmed Mohamed</td>
+                    <td>ahmed@gmail.com</td>
+                    <td class="status">نشط</td>
+                    <td>
+                        <button class="btn edit">تعديل</button>
+                        <button class="btn delete">حذف</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Ali Hassan</td>
+                    <td>ali@gmail.com</td>
+                    <td class="status">نشط</td>
+                    <td>
+                        <button class="btn edit">تعديل</button>
+                        <button class="btn delete">حذف</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Mohamed Adel</td>
+                    <td>mohamed@gmail.com</td>
+                    <td class="status">نشط</td>
+                    <td>
+                        <button class="btn edit">تعديل</button>
+                        <button class="btn delete">حذف</button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script>
+
+document.querySelectorAll(".delete").forEach(btn=>{
+
+    btn.addEventListener("click",()=>{
+
+        if(confirm("هل تريد حذف المستخدم؟")){
+            btn.closest("tr").remove();
+        }
+
+    });
+
+});
+
+document.getElementById("search").addEventListener("keyup",function(){
+
+    let value=this.value.toLowerCase();
+
+    document.querySelectorAll("#userTable tbody tr")
+    .forEach(row=>{
+
+        row.style.display=
+        row.innerText.toLowerCase().includes(value)
+        ? ""
+        : "none";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الملف الشخصي</title>
+<link rel="icon" type="image/-icon" href="logo.jpeg">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+nav{
+    background:#003566;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.profile{
+    max-width:900px;
+    margin:50px auto;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+.cover{
+    height:220px;
+    background:url("images/plane.jpg") center/cover;
+}
+
+.info{
+    text-align:center;
+    margin-top:-60px;
+    padding:20px;
+}
+
+.info img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+.info h2{
+    margin-top:15px;
+    color:#003566;
+}
+
+.info p{
+    color:gray;
+    margin-top:5px;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:#f8f8f8;
+    padding:20px;
+    width:180px;
+    border-radius:10px;
+}
+
+.box h3{
+    color:#003566;
+    margin-bottom:10px;
+}
+
+.bookings{
+    padding:30px;
+}
+
+.bookings h2{
+    color:#003566;
+    margin-bottom:20px;
+}
+
+.booking-card{
+    background:#f8f8f8;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+}
+
+.btn{
+    display:inline-block;
+    background:#ffc300;
+    color:black;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+    margin-top:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">✈ Sky Travel</div>
+    <a href="yaso.htm">العودة للرئيسية</a>
+</nav>
+
+<div class="profile">
+
+    <div class="cover"></div>
+
+    <div class="info">
+        <img src="login/me.jpeg" alt="User">
+
+        <h2>yaseen</h2>
+        <p>عضو منذ 2026</p>
+
+        <div class="stats">
+
+            <div class="box">
+                <h3>12</h3>
+                <p>رحلة محجوزة</p>
+            </div>
+
+            <div class="box">
+                <h3>8</h3>
+                <p>فنادق محجوزة</p>
+            </div>
+
+            <div class="box">
+                <h3>4500</h3>
+                <p>نقاط المكافآت</p>
+            </div>
+
+        </div>
+
+        <a href="#" class="btn">تعديل الملف الشخصي</a>
+
+    </div>
+
+    <div class="bookings">
+
+        <h2>آخر الحجوزات</h2>
+
+        <div class="booking-card">
+            ✈ القاهرة → دبي <br>
+            15 يونيو 2026
+        </div>
+
+        <div class="booking-card">
+            🏨 فندق دبي جراند <br>
+            15 - 20 يونيو 2026
+        </div>
+
+        <div class="booking-card">
+            ✈ دبي → لندن <br>
+            25 يونيو 2026
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

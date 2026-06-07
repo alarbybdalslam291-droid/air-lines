@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment | Sky Wings</title>
+<link rel="icon" type="image/-icon" href="logo.jpeg">
+
+
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<style>
+    .payment-section{
+    width:90%;
+    max-width:600px;
+    margin:60px auto;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.payment-section h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#001f3f;
+}
+
+.payment-section form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.payment-section input{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.row{
+    display:flex;
+    gap:15px;
+}
+
+.row input{
+    flex:1;
+}
+
+.payment-section button{
+    padding:15px;
+    background:#00aaff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.payment-section button:hover{
+    background:#0088cc;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Sky Wings</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="flights.html">Flights</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="offers.html">Offers</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="payment-section">
+
+    <h1>Payment Details</h1>
+
+    <form id="paymentForm">
+
+        <input type="text" placeholder="Card Holder Name" required>
+
+        <input type="text" placeholder="Card Number" maxlength="16" required>
+
+        <div class="row">
+            <input type="text" placeholder="MM/YY" required>
+            <input type="text" placeholder="CVV" maxlength="3" required>
+        </div>
+
+        <input type="text" placeholder="Billing Address" required>
+        <a href="rsg.html"> <button type="submit">Pay Now</button></a>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 yasin group Airlines</p>
+</footer>
+
+<script>
+document.getElementById("paymentForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("Payment Successful ✅");
+
+    window.location.href = "index.html";
+
+});
+</script>
+
+</body>
+</html>
